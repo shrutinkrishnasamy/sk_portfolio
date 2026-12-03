@@ -10,7 +10,7 @@ export const portfolioData = {
   linkedin: "https://www.linkedin.com/in/shrutinkrishnasamy/",
   github: "https://github.com/shrutinkrishnasamy",
   leetcode: "https://leetcode.com/u/shrutink/",
-  resumeLink: "https://drive.google.com/file/d/1W5_ipw8mcpbsHV2YvumsbJk7Hpyy4ntT/view",
+  resumeLink: "https://drive.google.com/file/d/1L_5gVZOElVOj_PlYHhb-gKXAVeGCjqTY/view?usp=sharing",
 
   aboutSummary: "Pre-final year Information Technology student focused on full-stack development, backend development, and AI/ML. Experienced in building web applications and REST APIs using Java, Spring Boot, React.js, and Firebase. Worked on projects involving multilingual NLP and AI-based emergency response systems, with a focus on building practical software solutions and continuously improving my development skills.",
 
