@@ -25,9 +25,3 @@ Faithfully adapted from the clean, high-contrast, rounded-pill aesthetic of the 
     - **CLAF-Net**: Zero-Shot Multilingual Disaster Response Classification Framework (PyTorch, XLM-RoBERTa, Context Fusion).
   - **Certifications**: LeetCode 150+ DSA, Meta Full Stack, Cisco CCNA, NPTEL, and LinkedIn Learning.
   - **Contact**: Fast communication cards (Call, WhatsApp, Email, LinkedIn, GitHub).
-
-
-
-### 4. Deploy to Netlify
-1. Drag and drop the `dist/` folder into [Netlify Drop](https://app.netlify.com/drop), or
-2. Push this repo to GitHub and connect it to Netlify with build command `npm run build` and publish directory `dist`.
