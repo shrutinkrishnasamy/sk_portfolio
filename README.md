@@ -26,26 +26,7 @@ Faithfully adapted from the clean, high-contrast, rounded-pill aesthetic of the 
   - **Certifications**: LeetCode 150+ DSA, Meta Full Stack, Cisco CCNA, NPTEL, and LinkedIn Learning.
   - **Contact**: Fast communication cards (Call, WhatsApp, Email, LinkedIn, GitHub).
 
----
 
-## 🚀 Getting Started
-
-### 1. Install Dependencies
-```bash
-npm install
-```
-
-### 2. Start Local Development Server
-```bash
-npm run dev
-```
-Open [http://localhost:5173](http://localhost:5173) in your browser (or scan/open from your mobile device on the same local network).
-
-### 3. Build for Production
-```bash
-npm run build
-```
-The optimized production files will be in the `dist/` directory, ready to deploy to Netlify, Vercel, or GitHub Pages.
 
 ### 4. Deploy to Netlify
 1. Drag and drop the `dist/` folder into [Netlify Drop](https://app.netlify.com/drop), or
