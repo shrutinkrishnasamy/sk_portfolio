@@ -11,7 +11,7 @@ export default function About() {
         <div className="about-pic-container">
           <img 
             src="./assets/profile-pic.jpg" 
-            alt="Shrutin K About Portrait" 
+            alt={`${portfolioData.name} About Portrait`} 
           />
         </div>
 

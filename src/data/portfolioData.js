@@ -1,5 +1,5 @@
 export const portfolioData = {
-  name: "Shrutin K",
+  name: "Shrutin Krishnasamy",
   shortName: "Shrutin",
   tagline: "Full-Stack Developer & AI/ML Engineer",
   subTagline: "Pre-final year Information Technology student focused on full-stack development, backend REST APIs, and practical AI/ML solutions.",
@@ -20,6 +20,7 @@ export const portfolioData = {
     { label: "Research", value: "Co-Author", desc: "Multilingual NLP Disaster Response" },
     { label: "Certifications", value: "8+ Badges", desc: "Meta, Cisco CCNA, NPTEL" }
   ],
+  
 
   education: [
     {
